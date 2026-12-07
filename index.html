@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>스탑워치</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday tool, soft and quiet
+   IDEA a stopwatch pressed out of one sheet of soft grey material (neumorphism)
+   PICTURE the raised dial with a sunken face, coral sweep hand and minute sub-dial
+   COLOUR one soft grey ground for everything, light/dark shadows, one coral accent
+   TYPE Barlow Condensed for figures, Barlow for text
+   LAYOUT one fixed screen: dial left, readout/controls/laps right; phone stacks title, dial, readout, controls, laps; the lap well has fixed room, the page never scrolls */
+:root{color-scheme:light dark;--bg:light-dark(#e6e9ef,#26292f);--ink:light-dark(#2e3440,#e4e7ec);--muted:light-dark(#7a8292,#8e95a3);--hi:light-dark(rgba(255,255,255,.95),rgba(255,255,255,.055));--lo:light-dark(rgba(163,172,190,.75),rgba(0,0,0,.55));--acc:light-dark(#f0533a,#ff6f57);--good:light-dark(#2a8a5a,#5ed39a);--bad:light-dark(#d2412b,#ff7d68);--tick:light-dark(#4a5263,#aab1bf)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow:hidden}
+.app{height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:clamp(20px,4vw,56px);padding:clamp(20px,3.5vw,48px) max(4vw,16px);max-width:1240px;margin:0 auto}
+.left{display:grid;place-items:center;min-height:0}
+.dial{position:relative;width:min(100%,calc(100dvh - 120px),520px);aspect-ratio:1;border-radius:50%;background:var(--bg);box-shadow:-14px -14px 30px var(--hi),14px 14px 30px var(--lo)}
+.face{position:absolute;inset:7%;border-radius:50%;box-shadow:inset 8px 8px 18px var(--lo),inset -8px -8px 18px var(--hi)}
+.sub{position:absolute;left:39%;top:21%;width:22%;aspect-ratio:1;border-radius:50%;box-shadow:inset 4px 4px 8px var(--lo),inset -4px -4px 8px var(--hi)}
+.dial svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.cap{position:absolute;left:50%;top:50%;width:8%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:var(--bg);box-shadow:-3px -3px 6px var(--hi),3px 3px 6px var(--lo)}
+.cap::after{content:"";position:absolute;inset:32%;border-radius:50%;background:var(--acc)}
+.right{display:flex;flex-direction:column;gap:20px;min-height:0}
+h1{font:700 clamp(30px,3.4vw,40px)/1.05 "Barlow Condensed",sans-serif;letter-spacing:-.02em;margin:0}
+.screen{border-radius:22px;padding:18px 22px;box-shadow:inset 6px 6px 14px var(--lo),inset -6px -6px 14px var(--hi)}
+.read{font:700 clamp(48px,7vw,84px)/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.read small{font-size:.5em;color:var(--acc)}
+.lapnow{font:500 20px/1.2 "Barlow Condensed",sans-serif;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:6px;white-space:nowrap}
+.ctrl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+button{font:600 17px/1 Barlow,sans-serif;min-height:56px;border:0;border-radius:18px;background:var(--bg);color:var(--ink);cursor:pointer;padding:0 12px;box-shadow:-6px -6px 14px var(--hi),6px 6px 14px var(--lo);transition:box-shadow .15s,color .15s}
+button:hover:not(:disabled){color:var(--acc)}
+button:active:not(:disabled),button.on{box-shadow:inset 5px 5px 10px var(--lo),inset -5px -5px 10px var(--hi)}
+button:focus-visible{outline:2px solid var(--acc);outline-offset:4px}
+button:disabled{color:var(--muted);opacity:.55;cursor:default;box-shadow:-3px -3px 8px var(--hi),3px 3px 8px var(--lo)}
+#go{color:var(--acc)}
+.keys{font-size:14px;color:var(--muted);margin:-4px 0 0}
+kbd{font:600 13px Barlow,sans-serif;border-radius:6px;padding:1px 7px;box-shadow:-2px -2px 4px var(--hi),2px 2px 4px var(--lo)}
+.laps{flex:1 1 0;min-height:0;display:flex;flex-direction:column;border-radius:22px;padding:6px 14px 10px;box-shadow:inset 6px 6px 14px var(--lo),inset -6px -6px 14px var(--hi)}
+.lh{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 4px}
+.lh h2{font:700 20px/1 "Barlow Condensed",sans-serif;margin:0}
+.lh button{min-height:38px;font-size:14px;border-radius:12px;padding:0 14px;box-shadow:-4px -4px 9px var(--hi),4px 4px 9px var(--lo)}
+.list{flex:1 1 0;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{font-weight:600;font-size:13px;color:var(--muted);text-align:right;padding:4px 6px 6px}
+th:first-child,td:first-child{text-align:left}
+td{text-align:right;padding:7px 6px;white-space:nowrap;font:500 19px/1.2 "Barlow Condensed",sans-serif;border-top:1px solid color-mix(in srgb,var(--lo) 40%,transparent)}
+tr.best td{color:var(--good)}
+tr.worst td{color:var(--bad)}
+.tag{font:600 12px Barlow,sans-serif;margin-left:6px;vertical-align:2px}
+.empty{color:var(--muted);margin:0;padding:10px 6px}
+@media(max-width:860px){
+.app{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:18px;padding:16px max(4vw,16px)}
+.dial{width:min(72vw,32dvh,360px)}
+.right{gap:14px}
+h1{position:absolute;left:-9999px}
+.screen{padding:12px 18px;display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.read{font-size:clamp(40px,12vw,60px)}
+.lapnow{margin:0;font-size:18px}
+.keys{display:none}
+button{min-height:52px}
+.laps{min-height:150px}
+}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+</style>
+</head>
+<body>
+<main class="app">
+  <div class="left">
+    <div class="dial" aria-label="스탑워치 다이얼" role="img">
+      <div class="face"></div>
+      <div class="sub"></div>
+      <svg id="svg" viewBox="0 0 400 400"></svg>
+      <div class="cap"></div>
+    </div>
+  </div>
+  <div class="right">
+    <h1>스탑워치</h1>
+    <div class="screen">
+      <div class="read" id="read">00:00<small>.00</small></div>
+      <div class="lapnow" id="lapnow">랩 1 · 00:00.00</div>
+    </div>
+    <div class="ctrl">
+      <button id="go" type="button">시작</button>
+      <button id="lap" type="button" disabled>랩</button>
+      <button id="reset" type="button" disabled>초기화</button>
+    </div>
+    <p class="keys"><kbd>Space</kbd> 시작/정지 · <kbd>L</kbd> 랩 · <kbd>R</kbd> 초기화</p>
+    <section class="laps">
+      <div class="lh"><h2>랩 기록</h2><button id="copy" type="button" disabled>복사</button></div>
+      <div class="list" id="lapbox"></div>
+    </section>
+  </div>
+</main>
+<script>
+{
+const $=id=>document.getElementById(id);
+const svg=$('svg');
+const C=200,SC=120; // main centre, sub-dial centre y (sub-dial: 39%..61% x, 21%..43% y => centre 200,128, r 44)
+const SY=128,SR=44;
+let ticks='',nums='',mt='';
+for(let i=0;i<300;i++){
+  if(i%5)continue;
+  const a=i/300*2*Math.PI,big=i%25===0,r1=170,r2=big?152:162;
+  ticks+=`<line x1="${(C+r1*Math.sin(a)).toFixed(1)}" y1="${(C-r1*Math.cos(a)).toFixed(1)}" x2="${(C+r2*Math.sin(a)).toFixed(1)}" y2="${(C-r2*Math.cos(a)).toFixed(1)}" stroke-width="${big?3:1.3}" stroke-linecap="round"/>`;
+}
+for(let s=5;s<=60;s+=5){const a=s/60*2*Math.PI;nums+=`<text x="${(C+134*Math.sin(a)).toFixed(1)}" y="${(C-134*Math.cos(a)+7).toFixed(1)}">${s}</text>`}
+for(let m=0;m<30;m++){const a=m/30*2*Math.PI,big=m%5===0,r1=SR-5,r2=big?SR-12:SR-9;mt+=`<line x1="${(C+r1*Math.sin(a)).toFixed(1)}" y1="${(SY-r1*Math.cos(a)).toFixed(1)}" x2="${(C+r2*Math.sin(a)).toFixed(1)}" y2="${(SY-r2*Math.cos(a)).toFixed(1)}" stroke-width="${big?1.8:.9}" stroke-linecap="round"/>`}
+svg.innerHTML=`<g stroke="var(--tick)">${ticks}${mt}</g>
+<g font-family="Barlow Condensed, sans-serif" font-weight="600" font-size="21" fill="var(--ink)" text-anchor="middle">${nums}</g>
+<text x="${C}" y="${SY+SR+18}" text-anchor="middle" font-family="Barlow, sans-serif" font-size="12" fill="var(--muted)">분</text>
+<line id="mhand" x1="${C}" y1="${SY+6}" x2="${C}" y2="${SY-SR+12}" stroke="var(--acc)" stroke-width="3" stroke-linecap="round"/>
+<circle cx="${C}" cy="${SY}" r="4" fill="var(--acc)"/>
+<g id="hand"><line x1="${C}" y1="${C+34}" x2="${C}" y2="${C-158}" stroke="var(--acc)" stroke-width="3.5" stroke-linecap="round"/><circle cx="${C}" cy="${C+34}" r="7" fill="none" stroke="var(--acc)" stroke-width="3"/></g>`;
+const hand=$('hand'),mhand=$('mhand');
+
+// acc = ms before current run, t0 = Date.now() at last start (null when stopped), laps = cumulative ms
+let st={acc:0,t0:null,laps:[]};
+const save=()=>{try{localStorage.setItem('sw-state',JSON.stringify(st))}catch(e){}};
+const now=()=>st.acc+(st.t0===null?0:Date.now()-st.t0);
+const fmt=ms=>{ms=Math.max(0,Math.floor(ms));const cs=Math.floor(ms/10)%100,s=Math.floor(ms/1000)%60,m=Math.floor(ms/60000)%60,h=Math.floor(ms/3600000);const p=n=>String(n).padStart(2,'0');const main=(h?h+':':'')+p(m)+':'+p(s);return{main,cs:p(cs),full:main+'.'+p(cs)}};
+const read=$('read'),lapnow=$('lapnow');
+let last='';
+function tick(){
+  const t=now(),f=fmt(t);
+  if(f.full!==last){
+    last=f.full;
+    read.innerHTML=f.main+'<small>.'+f.cs+'</small>';
+    const prev=st.laps.length?st.laps[st.laps.length-1]:0;
+    lapnow.textContent='랩 '+(st.laps.length+1)+' · '+fmt(t-prev).full;
+  }
+  hand.setAttribute('transform','rotate('+((t%60000)/60000*360).toFixed(2)+' '+C+' '+C+')');
+  mhand.setAttribute('transform','rotate('+((t%1800000)/1800000*360).toFixed(2)+' '+C+' '+SY+')');
+  if(st.t0!==null)requestAnimationFrame(tick);
+}
+function ui(){
+  const run=st.t0!==null,t=now();
+  $('go').textContent=run?'정지':(t>0?'계속':'시작');
+  $('go').classList.toggle('on',run);
+  $('lap').disabled=!run;
+  $('reset').disabled=run||t===0;
+  $('copy').disabled=!st.laps.length;
+}
+function renderLaps(){
+  const box=$('lapbox');
+  if(!st.laps.length){box.innerHTML='<p class="empty">실행 중에 랩을 누르면 구간 기록이 여기에 쌓입니다. 최신 기록이 맨 위에 옵니다.</p>';return}
+  const sp=st.laps.map((c,i)=>c-(i?st.laps[i-1]:0));
+  let bi=-1,wi=-1;
+  if(sp.length>1){bi=sp.indexOf(Math.min(...sp));wi=sp.indexOf(Math.max(...sp))}
+  const rows=sp.map((s,i)=>`<tr class="${i===bi?'best':i===wi?'worst':''}"><td>${i+1}${i===bi?'<span class="tag">최고</span>':i===wi?'<span class="tag">최저</span>':''}</td><td>${fmt(s).full}</td><td>${fmt(st.laps[i]).full}</td></tr>`).reverse().join('');
+  box.innerHTML='<table><thead><tr><th>랩</th><th>구간</th><th>누적</th></tr></thead><tbody>'+rows+'</tbody></table>';
+  box.scrollTop=0;
+}
+function toggle(){
+  if(st.t0===null){st.t0=Date.now();requestAnimationFrame(tick)}
+  else{st.acc+=Date.now()-st.t0;st.t0=null;tick()}
+  ui();save();
+}
+function lap(){if(st.t0===null)return;st.laps.push(now());renderLaps();ui();save()}
+function reset(){if(st.t0!==null)return;st={acc:0,t0:null,laps:[]};last='';renderLaps();tick();ui();save()}
+$('go').addEventListener('click',toggle);
+$('lap').addEventListener('click',lap);
+$('reset').addEventListener('click',reset);
+$('copy').addEventListener('click',async e=>{
+  const b=e.currentTarget;
+  const txt='랩\t구간\t누적\n'+st.laps.map((c,i)=>(i+1)+'\t'+fmt(c-(i?st.laps[i-1]:0)).full+'\t'+fmt(c).full).join('\n');
+  try{await navigator.clipboard.writeText(txt);b.textContent='복사됨'}catch(err){b.textContent='복사 실패'}
+  setTimeout(()=>{b.textContent='복사'},1500);
+});
+document.addEventListener('keydown',e=>{
+  if(e.metaKey||e.ctrlKey||e.altKey)return;
+  if(e.code==='Space'){e.preventDefault();toggle()}
+  else if(e.key==='l'||e.key==='L')lap();
+  else if(e.key==='r'||e.key==='R')reset();
+});
+document.addEventListener('keyup',e=>{if(e.code==='Space')e.preventDefault()});
+const boot=d=>{
+  let s=d&&Array.isArray(d.laps)?d:null;
+  if(!s){try{s=JSON.parse(localStorage.getItem('sw-state')||'null')}catch(e){}}
+  if(s&&Array.isArray(s.laps)&&typeof s.acc==='number')st={acc:s.acc,t0:typeof s.t0==='number'?s.t0:null,laps:s.laps.filter(n=>typeof n==='number')};
+  renderLaps();ui();tick();
+};
+window.claude?.hot?.snapshot?.(()=>st);
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
