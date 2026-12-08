@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "airoasting": {
+      "source": {
+        "source": "github",
+        "repo": "airoasting/skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "casting@airoasting": true
+  }
+}
