@@ -9,20 +9,20 @@
 ## (A) 조사 메모
 
 ### 1. 기원과 역사
-- F1. 커피가 언제, 어떻게 발견됐는지 정확히 아는 사람은 없음. 세계의 커피는 에티오피아 고원의 오래된 커피 숲에서 이어져 옴. 출처: 미국커피협회(NCA) History of Coffee, https://www.ncausa.org/about-coffee/history-of-coffee · 확인
+- F1. 커피가 언제, 어떻게 발견됐는지 정확히 아는 사람은 없음. 세계의 커피는 에티오피아 고원의 오래된 커피 숲에서 이어져 옴. 단, 에티오피아는 아라비카(Coffea arabica)의 원산지이며 로부스타(Coffea canephora)의 원산지는 아님. 로부스타의 자생지는 서·중부 열대 아프리카(서아프리카에서 남수단·앙골라 북부까지, 재배 로부스타의 기원지로 콩고 분지가 거론됨). 출처: 미국커피협회(NCA) History of Coffee, https://www.ncausa.org/about-coffee/history-of-coffee , 큐왕립식물원 Plants of the World Online(Coffea canephora) https://powo.science.kew.org/taxon/747068-1 , Wikipedia Coffea canephora https://en.wikipedia.org/wiki/Coffea_canephora · 확인(로부스타 자생지는 검색 요약 기준, POWO 원문 대조 권장)
 - F2. 칼디 이야기(전해 오는 이야기): 목동 칼디가 어떤 나무 열매를 먹은 염소들이 밤에도 기운이 넘치는 것을 봤다는 이야기. 브리태니커는 이 이야기의 배경을 850년 무렵으로 소개. UC어바인 역사학자 스티븐 토픽은 "한 사람이 커피를 발견한 것은 아니다"라고 말함. 출처: NCA(위 URL), 브리태니커 https://www.britannica.com/topic/history-of-coffee , UCI News(2009) https://news.uci.edu/2009/01/20/coffee-the-drink-that-changed-the-world · 확인(전설로만 표기)
 - F3. 15세기 예멘의 수피(이슬람 수도자)들이 기도 중 졸음을 쫓으려 커피를 마심. 출처: 브리태니커(위 URL), Folger Shakespeare Library https://www.folger.edu/blogs/shakespeare-and-beyond/islamic-history-of-coffee/ · 확인
 - F4. 홍해 연안 예멘 항구 모카(Mocha)가 커피 무역의 중심지였고 '모카'라는 이름이 여기서 나옴. 출처: Smithsonian Magazine https://www.smithsonianmag.com/smart-news/your-mocha-named-after-birthplace-coffee-trade-180965016/ · 확인
 - F5. 커피하우스는 15세기 메카, 16세기 콘스탄티노플(지금의 이스탄불)에 생김. 이스탄불 첫 커피하우스 연도는 자료마다 1544년, 1554~1555년 등으로 다름 [확인 필요]. 출처: 브리태니커(위 URL) · 세기 단위만 확인
 
 ### 2. 커피나무와 열매
-- F6. 아라비카 커피나무는 심은 지 2~4년 뒤 작고 하얀 향기로운 꽃을 피움(원예 자료는 3~5년이라고도 함). 꽃향기를 재스민에 비유하는 자료 있음(원예 블로그 수준, 공신력 낮음). 출처: Wikipedia Coffea arabica https://en.wikipedia.org/wiki/Coffea_arabica · 확인(연수 범위로만 쓸 것)
+- F6. 아라비카 커피나무는 심은 뒤 몇 년이 지나야 작고 하얀 향기로운 꽃을 피움. 자료별 범위: 2~4년(Wikipedia Coffea arabica), 3~4년(NC State Extension, 플로리다대 IFAS HS306), 3~5년(위스콘신대 Master Gardener). 캘리포니아대 ANR은 이른 품종 2~3년, 늦은 품종 3년 이상으로 구분. 원고는 "3~4년쯤" 또는 "몇 년"으로 쓰기 권장. 꽃향기를 재스민에 비유하는 자료 있음(원예 블로그 수준, 공신력 낮음). 출처: Wikipedia Coffea arabica https://en.wikipedia.org/wiki/Coffea_arabica , NC State Extension https://plants.ces.ncsu.edu/plants/coffea-arabica/ , UF IFAS HS306 https://ask.ifas.ufl.edu/publication/HS306 , UW Master Gardener https://mastergardener.extension.wisc.edu/files/2015/12/Coffea.pdf · 확인(연수 범위로만 쓸 것)
 - F7. 열매는 초록에서 익으면 짙고 반짝이는 빨간색이 되어 '체리'라고 부름. 한 나무에서도 익는 때가 달라 대개 손으로 여러 번 나눠 땀. 출처: Wikipedia Coffea arabica(위 URL), Alimentarium https://www.alimentarium.org/en/node/1279 · 확인
 - F8. 커피 체리 하나에는 보통 씨앗 두 개가 마주 보고 들어 있음(맞닿는 면이 납작함). 가끔 하나만 자라 동그란 씨앗이 되며 '피베리'라 부름. 피베리 비율 5~10%는 출처 1곳뿐 [확인 필요]. 출처: Wikipedia Peaberry https://en.wikipedia.org/wiki/Peaberry · 확인
 - F9. 커피는 북회귀선과 남회귀선 사이 '커피 벨트(빈 벨트)'에서 주로 자람. 재배국 수 "40개국 이상" 표현이 있으나 원출처 대조 [확인 필요]. 출처: Carbon Brief Commodity Profile: Coffee https://interactive.carbonbrief.org/commodity-profile-coffee/ · 벨트 위치 확인
 - F10. 세계 생산은 아라비카 약 60%, 로부스타 약 40%(Carbon Brief). 70:30으로 적은 자료도 있음(커피 회사 블로그). 출처: Carbon Brief(위 URL) · 확인(비율은 '절반이 넘는다' 정도로 쓰기 권장)
 - F11. 아라비카는 높고 서늘한 곳을, 로부스타는 덥고 낮은 곳을 견딤. 출처: Carbon Brief(위 URL) · 확인
-- F12. 브라질이 세계 최대 생산국으로 세계 생산의 40% 가까이 차지. 베트남은 로부스타를 가장 많이 생산. 2026/27년 세계 생산 전망 1억 8,970만 자루(60kg 자루), 기록 수준. 베트남 전망치는 3,250만/3,170만 자루로 엇갈림 [확인 필요]. 출처: 미국 농무부 해외농업청(USDA FAS) Coffee: World Markets and Trade(2026년 7월) https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf · 브라질 1위·약 40% 확인
+- F12. 브라질이 세계 최대 생산국으로 세계 생산의 40% 가까이 차지(USDA 2026년 7월 보고서의 2026/27년 전망 기준: 브라질 7,190만 자루 ÷ 세계 1억 8,970만 자루 = 약 38%. 2026년 11월 USDA 갱신에선 브라질 7,250만 자루로 상향). 베트남은 로부스타를 가장 많이 생산. 2026/27년 세계 생산 전망 1억 8,970만 자루(60kg 자루), 기록 수준. 베트남 전망치는 3,250만/3,170만 자루로 엇갈림 [확인 필요]. 출처: 미국 농무부 해외농업청(USDA FAS) Coffee: World Markets and Trade(2026년 7월) https://apps.fas.usda.gov/psdonline/circulars/2026/07/coffee.pdf · 브라질 1위·약 40% 확인
 
 ### 3. 가공·로스팅·추출
 - F13. 워시드(물 가공): 껍질과 과육을 벗긴 뒤 씨앗을 말림. 맛이 깔끔하고 산뜻한 편. 내추럴(자연 건조): 체리를 통째로 건조대나 마당에 펴 말린 뒤 씨앗을 꺼냄. 출처: Britannica Processing the bean https://www.britannica.com/topic/coffee/Processing-the-bean , Wikipedia Peaberry 외 검색 요약 · 확인. 건조에 최대 4주, 수분 약 11%까지는 업계 자료 1곳 [확인 필요]
@@ -37,20 +37,20 @@
 - F18. 카페인은 식물이 벌레에게 먹히지 않도록 지키는 천연 살충 성분 역할을 할 수 있음(1984년 Science 논문). 출처: Nathanson(1984), PubMed https://pubmed.ncbi.nlm.nih.gov/6207592/ · 확인
 - F19. 카페인은 몸을 깨어 있게 만드는 성분. 너무 많이 먹으면 가슴 두근거림, 머리 아픔, 잠 못 자기 등이 생길 수 있어 증상이 있으면 줄이거나 끊으라고 식약처가 안내. 출처: 식약처 안내를 실은 KDI 경제교육·정보센터 https://eiec.kdi.re.kr/policy/materialView.do?num=288301 · 확인
 - F20. 식약처 카페인 최대 일일 섭취 권고량: 성인 400mg 이하, 임산부 300mg 이하, 어린이·청소년 체중 1kg당 2.5mg 이하. 출처: 정책브리핑 https://www.korea.kr/news/reporterView.do?newsId=148975252 , KDI(위 URL) · 확인. 계산 예(추정): 체중 30kg 어린이는 하루 75mg 이하.
-- F21. 식약처 조사(커피류 208개 제품) 1회 제공량 평균 카페인: 커피침출액 107.7mg, 커피음료 88.4mg, 조제커피 52.9mg. 조사 연도 [확인 필요]. 출처: 식약처 수입식품정보마루 https://impfood.mfds.go.kr/CFBBB02F02/getCntntsDetail?cntntsSn=281601 · 수치 확인
+- F21. 식약처 조사(커피류 208개 제품) 1회 제공량 평균 카페인: 커피침출액 107.7mg, 커피음료 88.4mg, 조제커피 52.9mg. 발표 시점은 2015년 6월로 보임(데일리팜 2015-06-30 보도, 같은 발표의 1인당 하루 카페인 섭취 67.8mg·커피류 208개 평균 449.1mg/kg). 섭취량 평가는 국민건강영양조사 2010~2012년 자료 기반. 제품 분석 연도와 보도자료 원문 일자는 [확인 필요]. 출처: 식약처 수입식품정보마루 https://impfood.mfds.go.kr/CFBBB02F02/getCntntsDetail?cntntsSn=281601 , 데일리팜(2015) https://www.dailypharm.com/user/news/124525 · 수치 확인. 약 10년 전 조사이고 원문 일자가 미확인이므로 본문엔 수치 없이("커피 한 잔에도 어린이 권고량을 넘는 카페인이 들어 있을 수 있어요") 쓰기 권고. 수치를 쓰려면 "2015년 식약처 발표"를 함께 적을 것.
 - F22. 미국소아과학회(AAP) 부모 안내: 어린이 몸에는 카페인이 필요 없음. 큰 컵 커피 음료는 카페인이 매우 많을 수 있음. 출처: HealthyChildren.org(AAP) https://healthychildren.org/English/healthy-living/nutrition/Pages/the-effects-of-caffeine-on-kids-a-parents-guide.aspx · 확인. "12살 미만은 피하고 12~18살은 하루 100mg 이하"는 시애틀어린이병원이 AAP 권고로 소개한 것(AAP 원문 [확인 필요]) https://www.seattlechildrens.org/healthy-tides/why-kids-and-teens-should-avoid-energy-drinks/
-- F23. AAP는 어린이 음료로 물과 우유를 권하고, 단 커피·탄산음료 등을 피하라고 안내. 출처: AAP 보도자료 https://www.aap.org/en/news-room/news-releases/health--safety-tips/aap-offers-8-ways-to-reduce-sugar-and-caffeine-in-your-childs-diet · 확인
+- F23. AAP는 어린이 음료로 물과 우유를 권하고, 단 커피·탄산음료 등을 피하라고 안내. 출처: AAP 보도자료 https://www.aap.org/en/news-room/news-releases/health--safety-tips/aap-offers-8-ways-to-reduce-sugar-and-caffeine-in-your-childs-diet · 확인. 물·우유 권장은 AAP 근거이며 식약처 근거(F20·F21)에는 없음. 원고에서 "물과 우유" 문장은 AAP 출처로 표기.
 
 ### 6. 한국과 커피
 - F24. 개화기에 커피를 '가배'·'가비'(소리를 한자로 옮긴 말), '양탕국'(서양에서 온 검고 쓴 탕국)이라 부름. 양탕국은 사전에 없는 민간 말. 출처: 경기도 '경기도의 힘' 어바웃 커피 https://www.gg.go.kr/myggd/vol157/sub2_5.html , 한국경제 생글생글 https://sgsg.hankyung.com/article/2007011088491 · 확인
 - F25. 고종이 1896년 아관파천 때 러시아 공사관에서 커피를 즐겼다는 이야기가 널리 알려짐(전해 오는 이야기·통설). 반론: 그 전에 이미 궁중에서 서양 손님에게 커피를 대접한 기록(알렌 일기)이 있어 '고종이 처음'은 사실이 아니라는 지적. 출처: 조선일보 유석재 칼럼(2024) https://v.daum.net/v/20240614000145426 · 통설과 반론 모두 확인, 1차 사료 원문 [확인 필요]
 - F26. 손탁이 1902년 정동에 서양식 손탁호텔을 세움. 서울시는 이곳을 서양식 커피를 팔던 곳으로 소개. '최초의 커피숍' 여부 [확인 필요]. 출처: 내 손안에 서울 https://mediahub.seoul.go.kr/archives/2011237 · 연도 확인
-- F27. 한국 성인 1명이 1년에 마시는 커피: 농식품부·aT 추정 2015년 349잔(수입량÷성인 인구로 낸 추정치). 민간 조사(유로모니터)는 2023년 405잔. 출처: 뉴시스(2017) https://www.newsis.com/view/NISX20170515_0014895482 , 아시아경제(2023) https://view.asiae.co.kr/article/2023122216533377961 · 확인(추정치임을 밝힐 것)
+- F27. 한국인 1명이 1년에 마시는 커피(두 수치는 기준이 다름): ① 농식품부·aT 추정 2015년 349잔은 성인 1인당(수입량÷성인 인구로 낸 추정치). ② 유로모니터 2023년 405잔은 전체 인구 1인당(같은 기준 세계 1인당 152잔과 비교해 두 배 이상, 아시아경제 2023-12-22). 기준이 달라 두 수치를 이어 증가 추세로 쓰면 안 됨. 출처: 뉴시스(2017) https://www.newsis.com/view/NISX20170515_0014895482 , 아시아경제(2023) https://view.asiae.co.kr/article/2023122216533377961 · 확인(추정치임과 성인/전체 인구 기준 차이를 밝힐 것)
 
 ### 7. 환경·공정무역·재활용
-- F28. 공정무역(페어트레이드) 커피는 값이 많이 떨어져도 농부가 받는 '최저 가격'을 정해 두고, 그 위에 마을 공동 사업에 쓰는 '프리미엄'을 더 줌. 워시드 아라비카 최저가는 2023년 1파운드당 1.80달러, 2026년 개정에서 2.00달러로 인상(적용일 [확인 필요]). 출처: Fairtrade International https://www.fairtrade.net/en/get-involved/news/why-fairtrade-coffee-matters-more-than-ever.html · 확인
+- F28. 공정무역(페어트레이드) 커피는 값이 많이 떨어져도 농부가 받는 '최저 가격'을 정해 두고, 그 위에 마을 공동 사업에 쓰는 '프리미엄'을 더 줌. 워시드 아라비카(1파운드, FOB) 최저가는 2023년 개정 1.80달러에서 2.00달러로 인상. 2026-07-30 Fairtrade 가격 개정 발표, 2026년 12월 1일 이후 체결 계약부터 적용(프리미엄 0.20달러 동일 적용). 같은 개정에서 내추럴 아라비카 1.95달러, 워시드 로부스타 1.35달러. 출처: Fairtrade International https://www.fairtrade.net/en/get-involved/news/why-fairtrade-coffee-matters-more-than-ever.html , 2026 가격 개정 발표문 https://www.fairtrade.net/content/dam/fairtrade/fairtrade-international/standards/standards-and-pricing-work-in-progress/2026-07-30_Coffee%20Price%20Announcement_EN.pdf , 개정 FAQ https://www.fairtrade.net/content/dam/fairtrade/fairtrade-international/standards/standards-and-pricing-work-in-progress/coffee-price-review/Fairtrade%20coffee%20price%20update%202026-FAQ.pdf · 확인
 - F29. 기후 변화로 2050년까지 지금 아라비카를 기르기 알맞은 땅의 절반이 알맞지 않게 될 것이라는 연구(2015). 출처: World Coffee Research https://worldcoffeeresearch.org/news/2015/climate-change-pinpointing-the-worlds-most-vulnerable-coffee-zones · 확인(예측임을 밝힐 것)
-- F30. 커피 찌꺼기(커피박) 국내 발생량 환경부 추정 2020년 약 35만 톤. 서울에서만 하루 약 145톤. 예전엔 대부분 묻거나 태웠고, 이후 순환자원으로 지정해 퇴비·생활용품 등으로 다시 쓰도록 함(지정 시행 연도 [확인 필요]). 출처: 파이낸셜뉴스(2022) https://www.fnnews.com/news/202203251100166489 , 서울시 환경 누리집 https://news.seoul.go.kr/env/archives/516137 · 확인
+- F30. 커피 찌꺼기(커피박) 국내 발생량 환경부 추정 2020년 약 35만 톤. 서울에서만 하루 약 145톤(서울시 2021년 12월 발표, 시내 커피전문점 약 1만 3,500곳 배출 기준). 예전엔 대부분 묻거나 태웠음. 환경부는 2022년 3월 15일 적극행정으로 커피전문점 배출 커피찌꺼기를 순환자원으로 인정했고, 2025년 7월 '순환자원 지정 등에 관한 고시' 개정안(커피찌꺼기 등 3개 품목 신규 지정)을 행정예고함. 개정 고시 최종 시행일 [확인 필요]. 출처: 파이낸셜뉴스(2022) https://www.fnnews.com/news/202203251100166489 , 서울시 환경 누리집(2021-12) https://news.seoul.go.kr/env/archives/516137 , 정책브리핑(2025 행정예고) https://korea.kr/news/policyNewsView.do?newsId=148946328 · 확인
 
 ### 해석
 - I1. 커피의 시작은 '전해 오는 이야기'와 '확인된 역사(15세기 예멘)'로 나눠 써야 오해가 없음(근거 F1·F2·F3).
@@ -151,3 +151,17 @@
 5. 초록 생두를 볶아 갈색으로 만드는 일은? ①분쇄 ②로스팅 ③추출 · 정답 ② (F14)
 6. 아메리카노는 에스프레소에 무엇을 더한 것일까요? ①우유 ②뜨거운 물 ③초콜릿 · 정답 ② (F17)
 7. 어린이에게 가장 알맞은 음료는? ①커피 ②물과 우유 ③에너지 음료 · 정답 ② (F22·F23)
+
+## 보강 정정(2026-12-08)
+| 항목 | 바뀐 값 | 출처 |
+|---|---|---|
+| F1 | 에티오피아는 아라비카 원산지(로부스타 아님). 로부스타 자생지는 서·중부 열대 아프리카 | NCA, Kew POWO, Wikipedia Coffea canephora |
+| F6 | 첫 꽃까지 2~4년 / 3~4년 / 3~5년(자료별), 원고는 "3~4년쯤" | Wikipedia, NC State Ext., UF IFAS HS306, UW Master Gardener |
+| F12 | "40% 가까이" = USDA 2026년 7월 보고서 2026/27 전망(7,190만÷1억 8,970만 자루, 약 38%) | USDA FAS(2026-07) |
+| F21 | 발표 시점 2015년 6월로 보임(섭취 평가는 국건영 2010~2012). 원문 일자 [확인 필요] 유지, 본문엔 수치 없이 쓰기 권고 | 식약처 수입식품정보마루, 데일리팜(2015-06-30) |
+| F23 | 물·우유 권장은 AAP 근거, 식약처 근거엔 없음 | AAP 보도자료 |
+| F27 | 349잔(2015)=성인 1인당 추정(농식품부·aT), 405잔(2023)=전체 인구 1인당(유로모니터, 세계 152잔과 비교) | 뉴시스(2017), 아시아경제(2023-12-22) |
+| F28 | 워시드 아라비카 1파운드 1.80→2.00달러, 2026-12-01 이후 계약부터 적용(발표 2026-07-30). [확인 필요] 해제 | Fairtrade 2026 가격 개정 발표문·FAQ |
+| F30 | 하루 145톤 = 서울시 2021년 12월 발표, 시내 커피전문점 기준. 순환자원: 2022-03-15 적극행정 인정, 2025-07 고시 개정 행정예고, 최종 시행일 [확인 필요] | 서울시 환경 누리집, 정책브리핑 |
+
+참고: (B) 장 구성안 5-5의 "성인 1년 약 350~400잔"은 F27 정정에 맞춰 기준을 나눠 쓰도록 다음 단계에서 손볼 필요가 있음(이번 보강 범위 밖이라 그대로 둠).
